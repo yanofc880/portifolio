@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Yan Cleiton, estudante de Informática.">
+  <title>Yan Cleiton | Portfólio</title>
+  <!-- Tailwind CSS: carregado pelo CDN quando o site é aberto com internet. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 font-sans">
+  <header class="border-b border-sky-400/50 bg-slate-900 px-5 py-10 text-center shadow-lg">
+    <p class="mb-2 text-sm font-semibold uppercase tracking-[.25em] text-sky-400">Meu portfólio</p>
+    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Yan Cleiton</h1>
+    <p class="mt-3 text-slate-300">Apresentação do aluno e da minha jornada na Informática.</p>
+    <nav class="mt-7 flex flex-wrap justify-center gap-3" aria-label="Navegação principal">
+      <a class="rounded-full border border-sky-400/40 px-5 py-2 text-slate-200 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-300 bg-sky-500/20 text-sky-300" href="index.html">Início</a>
+      <a class="rounded-full border border-sky-400/40 px-5 py-2 text-slate-200 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-300 " href="sobre.html">Sobre mim</a>
+      <a class="rounded-full border border-sky-400/40 px-5 py-2 text-slate-200 transition hover:border-sky-400 hover:bg-sky-500/20 hover:text-sky-300 " href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="mx-auto w-full max-w-6xl space-y-8 px-5 py-10">
+    <section class="rounded-2xl border border-slate-700/90 bg-slate-900/90 p-6 shadow-xl sm:p-8 flex flex-col items-center gap-8 text-center md:flex-row md:p-10 md:text-left">
+      <img class="h-[360px] w-full max-w-[260px] rounded-2xl border-[3px] border-sky-400 object-cover object-[center_25%] shadow-xl" src="../img/aluno.webp" alt="Foto de Yan Cleiton">
+      <div class="max-w-2xl">
+        <span class="text-sm font-semibold uppercase tracking-widest text-sky-400">Apresentação</span>
+        <h2 class="mt-2 text-2xl font-bold sm:text-3xl">Yan Cleiton da Silva Rebouças</h2>
+        <p class="mt-4 leading-7 text-slate-300">Aluno do 1º ano do Ensino Médio no curso de Informática.</p>
+        <p class="mt-2 leading-7 text-slate-300">Este portfólio apresenta um pouco sobre minha vida escolar, meus estudos, minhas tecnologias e formas de contato.</p>
+        <a class="mt-5 inline-flex items-center justify-center rounded-xl bg-sky-600 px-5 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-sky-700" href="sobre.html">Conheça minha história</a>
+      </div>
+    </section>
+
+    <section class="rounded-2xl border border-slate-700/90 bg-slate-900/90 p-6 shadow-xl sm:p-8">
+      <h2 class="text-2xl font-bold tracking-tight">Informações do aluno</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="min-h-[104px] rounded-xl border border-sky-400/30 bg-slate-800 p-5 leading-relaxed text-slate-200"><p class="mb-1 text-xs font-bold uppercase tracking-wider text-sky-300">Nome</p><p>Yan Cleiton da Silva Rebouças</p></article>
+        <article class="min-h-[104px] rounded-xl border border-sky-400/30 bg-slate-800 p-5 leading-relaxed text-slate-200"><p class="mb-1 text-xs font-bold uppercase tracking-wider text-sky-300">Escola</p><p>EEEP Jeová Costa Lima</p></article>
+        <article class="min-h-[104px] rounded-xl border border-sky-400/30 bg-slate-800 p-5 leading-relaxed text-slate-200"><p class="mb-1 text-xs font-bold uppercase tracking-wider text-sky-300">Escolaridade</p><p>1º ano do Ensino Médio</p></article>
+        <article class="min-h-[104px] rounded-xl border border-sky-400/30 bg-slate-800 p-5 leading-relaxed text-slate-200"><p class="mb-1 text-xs font-bold uppercase tracking-wider text-sky-300">Curso</p><p>Informática</p></article>
+      </div>
+    </section>
+
+    <section class="rounded-2xl border border-slate-700/90 bg-slate-900/90 p-6 shadow-xl sm:p-8">
+      <h2 class="text-2xl font-bold tracking-tight">Meu GitHub</h2>
+      <div class="mt-6 flex flex-col items-center gap-6 lg:flex-row">
+        <img class="h-auto w-full max-w-[560px] rounded-xl border border-slate-700 object-cover" src="../img/github.webp" alt="Imagem do perfil do GitHub de Yan Cleiton">
+        <div class="text-center lg:text-left">
+          <p class="text-lg text-slate-300">Perfil: <strong class="text-white">yanofc880</strong></p>
+          <div class="mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
+            <a class="mt-5 inline-flex items-center justify-center rounded-xl bg-sky-600 px-5 py-3 font-bold text-white transition hover:-translate-y-0.5 hover:bg-sky-700 mt-0" href="https://github.com/yanofc880" target="_blank" rel="noopener noreferrer">Acessar GitHub</a>
+            <a class="mt-5 inline-flex items-center justify-center rounded-xl border border-sky-500 bg-slate-800 px-5 py-3 font-bold text-sky-200 transition hover:bg-slate-700 mt-0" href="https://github.com/yanofc880/projeto-php" target="_blank" rel="noopener noreferrer">Projeto PHP</a>
+            <a class="mt-5 inline-flex items-center justify-center rounded-xl border border-sky-500 bg-slate-800 px-5 py-3 font-bold text-sky-200 transition hover:bg-slate-700 mt-0" href="https://github.com/yanofc880/projeto-portifolio" target="_blank" rel="noopener noreferrer">Projeto do site</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800 bg-slate-950 px-5 py-6 text-center text-sm text-slate-400">
+    © 2026 Yan Cleiton da Silva Rebouças — Portfólio desenvolvido na disciplina de HTML/CSS.
+  </footer>
+</body>
+</html>
